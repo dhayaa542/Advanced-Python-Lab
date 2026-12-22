@@ -1,0 +1,8 @@
+S101,Arun,arun@gmail.com,9876543210
+S102,Meera,meera@gmail.com,9876543211
+S103,Rahul,rahul@gmail.com,9876543212
+S104,Priya,priya@gmail.com,9876543213
+S105,Karthik,karthik@gmail.com,9876543214
+S106,Divya,divya@gmail.com,9876543215
+S107,Vikram,vikram@gmail.com,9876543216
+S108,Sneha,sneha@gmail.com,9876543217
